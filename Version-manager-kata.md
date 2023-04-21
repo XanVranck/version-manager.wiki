@@ -5,7 +5,7 @@ VERSION MANAGER SETUP
 ---------------------
 
 1. Create a constructor that takes an optional parameter, as a String. This will represent the initial version. 
-* The input will be in one of the following formats: "{MAJOR}", "{MAJOR}.{MINOR}", or "{MAJOR}.{MINOR}.{PATCH}".
+* * * The input will be in one of the following formats: "{MAJOR}", "{MAJOR}.{MINOR}", or "{MAJOR}.{MINOR}.{PATCH}".
 * Start with the most simple test case with only a major version, and move to major.minor and finally major.minor.patch.
 
 
