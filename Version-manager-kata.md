@@ -24,6 +24,7 @@ VERSION MANAGER SETUP
 MAJOR - MINOR - PATCH - ROLLBACK
 --------------------------------
 This class should support a patch, minor, major and rollback method, all of which should be chainable
+
 5. version can increase the PATCH version
 * increase the patch number by 1.
 
